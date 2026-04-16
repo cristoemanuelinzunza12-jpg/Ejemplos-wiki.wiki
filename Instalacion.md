@@ -2,7 +2,7 @@
 ### Bienvenidos ala wiki de la materia y referente a todo lo wiki 
 ### instalación
 
-[Ir a google](https://relax.mad.uom.gr/calc.htm?lang=es)
+[Ir a relax](https://relax.mad.uom.gr/calc.htm?lang=es)
 
 
 
